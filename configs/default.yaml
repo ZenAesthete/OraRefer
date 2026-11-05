@@ -1,0 +1,27 @@
+# OraRefer default configuration. Keys and defaults are defined in orarefer/config.py; set data_root to the
+# folder of the dataset obtained from Zenodo (see README). Values stated in the paper are listed here.
+data_root: data/oral
+
+backbone: facebook/dinov2-base
+img_size: 448
+batch_size: 16
+epochs: 20
+base_lr: 0.0003
+
+lam_cls: 0.5
+lam_con: 0.1
+lam_raa: 0.05
+tversky_alpha: 0.3
+tversky_beta: 0.7
+box_pad_frac: 0.08
+mc_samples: 30
+cancer_sampling_boost: 2.0
+
+n_folds: 5
+inner_val_frac: 0.17
+concern_tau: 0.5
+
+target_sensitivity: 0.90
+delta: 0.05
+triage_alpha: 0.05
+calibration_parts: 5

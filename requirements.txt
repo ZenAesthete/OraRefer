@@ -1,0 +1,10 @@
+torch>=2.2
+transformers>=4.40
+albumentations>=2.0
+opencv-python-headless>=4.8
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+scikit-learn>=1.4
+pillow>=10.0
+pyyaml>=6.0

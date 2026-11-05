@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orarefer"
+version = "0.1.0"
+description = "OraRefer: segmentation-guided multi-photograph fusion for oral cancer screening with guaranteed patient-level sensitivity"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "Rupam Mukherjee"},
+    {name = "Mehakdeep Singh"},
+    {name = "Shirin Dasgupta"},
+    {name = "Subhamoy Mandal"},
+]
+dependencies = [
+    "torch>=2.2",
+    "transformers>=4.40",
+    "albumentations>=2.0",
+    "opencv-python-headless>=4.8",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+    "pillow>=10.0",
+    "pyyaml>=6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/ZenAesthete/OraRefer"
+
+[tool.setuptools]
+packages = ["orarefer"]
