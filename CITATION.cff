@@ -28,6 +28,9 @@ preferred-citation:
       given-names: Subhamoy
   journal: "arXiv preprint"
   year: 2026
+  url: "https://arxiv.org/abs/2611.08360"
   identifiers:
     - type: other
-      value: "arXiv:TODO-ARXIV"
+      value: "arXiv:2611.08360"
+    - type: doi
+      value: "10.48550/arXiv.2611.08360"

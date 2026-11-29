@@ -5,7 +5,7 @@
 Rupam Mukherjee\*, Mehakdeep Singh\*, Shirin Dasgupta, Subhamoy Mandal<br>
 Indian Institute of Technology Kharagpur · \*equal contribution
 
-[Paper (arXiv:TODO-ARXIV)](#citation) · [Data access](#data) · [Model weights](#model-weights) · [Citation](#citation)
+[Paper (arXiv:2611.08360)](https://arxiv.org/abs/2611.08360) · [Data access](#data) · [Model weights](#model-weights) · [Citation](#citation)
 
 ---
 
@@ -371,8 +371,10 @@ If you use this code, please cite the paper and the dataset:
                    Guaranteed Patient-Level Sensitivity},
   author        = {Mukherjee, Rupam and Singh, Mehakdeep and Dasgupta, Shirin and Mandal, Subhamoy},
   year          = {2026},
-  eprint        = {TODO-ARXIV},
-  archivePrefix = {arXiv}
+  eprint        = {2611.08360},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2611.08360}
 }
 
 @article{piyarathne2024oral,
