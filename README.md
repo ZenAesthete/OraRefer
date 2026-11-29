@@ -350,8 +350,8 @@ with `--config`.
 
 ## Model weights
 
-Trained weights are not distributed with this repository. To request them for non-commercial research, contact
-the authors (see [Contact](#contact)). Weights trained on the dataset remain subject to the dataset's terms.
+Trained weights are not distributed with this repository. To request them for non-commercial research, open an
+issue (see [Contact](#contact)). Weights trained on the dataset remain subject to the dataset's terms.
 
 ## Licence
 
@@ -398,4 +398,6 @@ If you use this code, please cite the paper and the dataset:
 
 ## Contact
 
-For questions, open an issue. To request model weights, email the corresponding author at TODO-EMAIL.
+For questions, and to request the model weights, open an
+[issue](https://github.com/ZenAesthete/OraRefer/issues). For a weights request, state your name, institution and
+intended non-commercial use; the authors will follow up by email.
